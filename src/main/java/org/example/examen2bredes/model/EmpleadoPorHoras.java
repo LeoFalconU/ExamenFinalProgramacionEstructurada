@@ -1,14 +1,14 @@
-package org.example.examen2bredes.model
+package org.example.examen2bredes.model;
 
 public class EmpleadoPorHoras extends Empleado {
 
-    private int horas
+    private int horas;
     private double pagoHora;
 
-    public EmpleadoPorHoras(String nombre, double salarioBase, int antiguedad int horas, double pagoHora) {
+    public EmpleadoPorHoras(String nombre, double salarioBase, int antiguedad, int horas, double pagoHora) {
         super(nombre, salarioBase, antiguedad);
         this.horas = horas;
-        this.pagoHora = pagoHora
+        this.pagoHora = pagoHora;
     }
 
     public double calcularSalario() {
@@ -18,6 +18,6 @@ public class EmpleadoPorHoras extends Empleado {
             salario += (horas - 40) * pagoHora;
         }
 
-        return aplicarSalarioMinimo(salario)
+        return aplicarSalarioMinimo(salario);
     }
 }
