@@ -8,7 +8,7 @@
       alignment="CENTER"
       xmlns:fx="http://javafx.com/fxml"
       fx:controller="org.example.examen2bredes.MainController"
-      stylesheets="@styles.css">
+      stylesheets="@style.css">
 
     <padding>
         <Insets top="20" right="20" bottom="20" left="20"/>

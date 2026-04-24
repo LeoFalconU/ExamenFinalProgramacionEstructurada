@@ -18,6 +18,6 @@ public class EmpleadoPorHoras extends Empleado {
             salario += (horas - 40) * pagoHora;
         }
 
-        return aplicarSalarioMinimo(salario);
+        return salario;
     }
 }
