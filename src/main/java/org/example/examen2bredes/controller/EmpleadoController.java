@@ -2,7 +2,6 @@ package org.example.examen2bredes.controller;
 
 import org.example.examen2bredes.model.*;
 
-import javax.lang.model.type.NullType;
 
 public class EmpleadoController {
 
