@@ -9,12 +9,11 @@ public EmpleadoFijo(String nombre, double salarioBase, int antiguedad) {
 public double calcularSalario() {
     double salario = getSalarioBase();
 
-    if (getAntiguedad() >= 5) {
-        salario *= 1.10;
-    } else if (getAntiguedad() >= 10){
+    if (getAntiguedad() >= 10) {
         salario *= 1.20;
-}
-
+    } else {(getAntiguedad() >= 5)
+        salario *= 1.10;
+    }
         return salario;
     }
             }
