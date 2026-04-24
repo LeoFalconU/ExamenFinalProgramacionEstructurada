@@ -1,6 +1,6 @@
-package org.example.examen2bredes.model
+package org.example.examen2bredes.model;
 
-public class EmpleadoFijo extends Empleado
+public class EmpleadoFijo extends Empleado{
 
 public EmpleadoFijo(String nombre, double salarioBase, int antiguedad) {
     super(nombre, salarioBase, antiguedad);
@@ -11,9 +11,7 @@ public double calcularSalario() {
 
     if (getAntiguedad() >= 5) {
         salario *= 1.10;
-    }
-
-    if (getAntiguedad() >= 10)
+    } else if (getAntiguedad() >= 10){
         salario *= 1.20;
 }
 
