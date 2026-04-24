@@ -6,6 +6,7 @@ public EmpleadoFijo(String nombre, double salarioBase, int antiguedad) {
     super(nombre, salarioBase, antiguedad);
 }
 
+@Override
 public double calcularSalario() {
     double salario = getSalarioBase();
 

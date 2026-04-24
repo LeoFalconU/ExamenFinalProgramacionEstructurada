@@ -9,11 +9,12 @@ public class EmpleadoComisionista extends Empleado {
         this.ventas = ventas;
     }
 
+    @Override
     public double calcularSalario() {
         double salario = ventas * 0.10;
 
         if (ventas > 10000) {
-            salario *= 0.15;
+            salario = salario + (salario * 0.05);
         }
 
         return salario;

@@ -2,12 +2,14 @@ package org.example.examen2bredes.controller;
 
 import org.example.examen2bredes.model.*;
 
+import javax.lang.model.type.NullType;
+
 public class EmpleadoController {
 
     public double procesar(String tipo, String nombre, double salarioBase, int antiguedad,
                            int horas, double pagoHora, double ventas) {
 
-        if (tipo = null || nombre = null || nombre.isEmpty()) {
+        if (tipo.isEmpty() || nombre.isEmpty()) {
             return 0;
         }
 

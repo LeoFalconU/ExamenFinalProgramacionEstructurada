@@ -11,11 +11,12 @@ public class EmpleadoPorHoras extends Empleado {
         this.pagoHora = pagoHora;
     }
 
+    @Override
     public double calcularSalario() {
         double salario = horas * pagoHora;
 
         if (horas > 40) {
-            salario += (horas - 40) * pagoHora;
+            salario = salario + ((horas - 40) * pagoHora);
         }
 
         return salario;
