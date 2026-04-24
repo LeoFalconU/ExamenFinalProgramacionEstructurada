@@ -1,19 +1,19 @@
-package org.example.examen2bredes
+package org.example.examen2bredes;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import org.example.examen2bredes.controller.EmpleadoController
+import org.example.examen2bredes.controller.EmpleadoController;
 
 public class MainController {
 
     @FXML private TextField txtNombre;
-    @FXML private TextField txtTipo
+    @FXML private TextField txtTipo;
     @FXML private TextField txtSalario;
     @FXML private TextField txtAntiguedad;
-    @FXML private TextField txtHoras
+    @FXML private TextField txtHoras;
     @FXML private TextField txtPagoHora;
     @FXML private TextField txtVentas;
-    @FXML private Label lblResultado
+    @FXML private Label lblResultado;
 
     private EmpleadoController controller = new EmpleadoController()
 
