@@ -11,8 +11,10 @@ public double calcularSalario() {
 
     if (getAntiguedad() >= 10) {
         salario *= 1.20;
-    } else {(getAntiguedad() >= 5)
+    } else if (getAntiguedad() >= 5){
         salario *= 1.10;
+    } else {
+        salario = aplicarSalarioMinimo(salario);
     }
         return salario;
     }

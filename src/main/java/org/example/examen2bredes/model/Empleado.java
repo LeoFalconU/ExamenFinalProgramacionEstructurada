@@ -20,7 +20,8 @@ public class Empleado {
         if (salario < 7000) {
             return salario = 7000;
         }
-
+        return salario;
+    }
         public void setSalarioBase(double salarioBase){
             this.salarioBase = salarioBase;
         }
@@ -40,4 +41,3 @@ public class Empleado {
             return antiguedad;
         }
     }
-}
