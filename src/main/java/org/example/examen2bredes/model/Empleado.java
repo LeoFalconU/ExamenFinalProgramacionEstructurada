@@ -21,22 +21,22 @@ public class Empleado {
             return salario = 7000;
         }
 
-        public void setSalarioBase ( double salarioBase){
+        public void setSalarioBase(double salarioBase){
             this.salarioBase = salarioBase;
         }
-        public void setNombre (String nombre){
+        public void setNombre(String nombre){
             this.nombre = nombre;
         }
-        public void setAntiguedad ( int antiguedad){
+        public void setAntiguedad(int antiguedad){
             this.antiguedad = antiguedad;
         }
-        public String getNombre () {
+        public String getNombre() {
             return nombre;
         }
-        public double getSalarioBase () {
+        public double getSalarioBase() {
             return salarioBase;
         }
-        public int getAntiguedad () {
+        public int getAntiguedad() {
             return antiguedad;
         }
     }
